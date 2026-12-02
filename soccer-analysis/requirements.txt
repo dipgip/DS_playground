@@ -1,0 +1,11 @@
+#Data access
+statsbombpy  #loads StatsBomb open Data
+pandas>=3.1
+numpy>=2.4
+
+#plotting
+matplotlib>=3.11
+mplsoccer    #pitches, shot maps, radars - soccer specific
+
+#Notebooks
+jupyter
