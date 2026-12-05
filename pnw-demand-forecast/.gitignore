@@ -8,3 +8,9 @@ data/*.duckdb*
 
 # Saved posterior samples from the notebooks (large; rebuilt by re-running the notebooks).
 results/*.nc
+
+# Exceptions: the Streamlit app reads these on Streamlit Cloud, so they must be committed.
+!data/grid.duckdb
+!results/idata_m4_full.nc
+!results/idata_m4_final.nc
+!results/idata_m5e_sub.nc
