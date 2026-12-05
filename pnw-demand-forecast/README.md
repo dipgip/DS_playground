@@ -5,8 +5,6 @@ Forecast hourly electricity demand for the Bonneville Power Administration
 Bayesian model that gives honest uncertainty ranges. The models are benchmarked
 against EIA's own published day-ahead forecast.
 
-*Work in progress. Modeling done through a test-period evaluation; next is scoring with forecast (not actual) weather.*
-
 ## Results (test period: Jan 2025 – Aug 2026, scored once)
 
 | Forecast | MAPE | Bias (MWh) | 90% interval coverage |
